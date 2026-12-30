@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0ea5a5" />
+      <stop offset="52%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)" />
+  <circle cx="358" cy="146" r="66" fill="url(#sun)" />
+  <circle cx="358" cy="146" r="82" fill="#fde047" opacity="0.22" />
+  <path d="M0 356 Q128 326 256 352 T512 346 L512 512 L0 512 Z" fill="url(#sea)" />
+  <ellipse cx="256" cy="368" rx="188" ry="52" fill="#65a30d" />
+  <ellipse cx="256" cy="360" rx="172" ry="40" fill="#84cc16" />
+  <!-- Cozy Bahay Kubo -->
+  <rect x="184" y="264" width="144" height="82" rx="10" fill="#fef3c7" />
+  <rect x="184" y="308" width="144" height="38" rx="6" fill="#d97706" />
+  <rect x="236" y="294" width="40" height="52" rx="6" fill="#78350f" />
+  <rect x="198" y="276" width="28" height="24" rx="4" fill="#fde047" />
+  <rect x="286" y="276" width="28" height="24" rx="4" fill="#fde047" />
+  <polygon points="154,272 256,178 358,272" fill="#e05a47" />
+  <polygon points="168,268 256,188 344,268" fill="#ea580c" opacity="0.25" />
+  <!-- Banderitas -->
+  <path d="M72 168 Q256 218 440 168" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.85" />
+  <polygon points="122,181 138,185 127,204" fill="#ef4444" />
+  <polygon points="166,190 182,193 172,213" fill="#facc15" />
+  <polygon points="212,195 228,196 220,217" fill="#22c55e" />
+  <polygon points="284,196 300,195 292,217" fill="#3b82f6" />
+  <polygon points="330,193 346,190 340,213" fill="#f97316" />
+  <polygon points="374,185 390,181 385,204" fill="#ec4899" />
+  <path d="M56 416 Q160 398 256 416 T456 416" fill="none" stroke="#99f6e4" stroke-width="7" stroke-linecap="round" opacity="0.7" />
+</svg>
