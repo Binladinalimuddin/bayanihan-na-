@@ -1,3 +1,4 @@
+
 name: Build Isla Bayanihan APK
 
 on:
@@ -22,17 +23,7 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
-      - name: Build Debug APK
-        run: ./gradlew assembleDebug
-
-      - name: Upload APK
-        uses: actions/upload-artifact@v4
-        with:
-          name: IslaBayanihan-debug
-          path: app/build/outputs/apk/debug/app-debug.apk
-
-
-          - name: Generate debug keystore
+      - name: Generate debug keystore
         run: |
           keytool -genkeypair \
             -keystore debug.keystore \
@@ -43,3 +34,12 @@ jobs:
             -keysize 2048 \
             -validity 10000 \
             -dname "CN=Android Debug,O=Android,C=US"
+
+      - name: Build Debug APK
+        run: ./gradlew assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: IslaBayanihan-debug
+          path: app/build/outputs/apk/debug/app-debug.apk
